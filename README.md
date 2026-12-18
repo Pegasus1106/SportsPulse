@@ -229,8 +229,6 @@ Open [http://localhost/sports/login system/register_form.php](http://localhost/s
 
 ## Author
 
-**Tejas Uttare** (20210702018)
-B.Tech CSE, Batch 2021–2025, Karnavati University
-tejas21btce48@karnavatiuniversity.edu.in
+**Tejas Uttare** 
+tejasuttare@gmail.com
 
-Guided by **Ms. Rama Maliya**, Assistant Professor, USCI, Karnavati University.
